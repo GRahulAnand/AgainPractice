@@ -4,7 +4,7 @@ public class Anu {
 
 	public static void main(String[] args) 
 	{
-	System.out.println("Anushka Program");
+	System.out.println("Anushka Programing");
 
 	}
 
